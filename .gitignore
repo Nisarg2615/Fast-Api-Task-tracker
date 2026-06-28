@@ -1,0 +1,66 @@
+# ── Environment Variables ──────────────────────────────────────────
+.env
+# Keep the example template committed
+!.env.example
+
+# ── Python ─────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+*.pyd
+
+# ── Virtual Environments ────────────────────────────────────────────
+.venv/
+venv/
+env/
+ENV/
+
+# ── Distribution / Build ────────────────────────────────────────────
+dist/
+build/
+*.egg-info/
+*.egg
+.eggs/
+
+# ── Database Files ──────────────────────────────────────────────────
+*.db
+*.sqlite
+*.sqlite3
+
+# ── Pytest / Testing ────────────────────────────────────────────────
+.pytest_cache/
+.coverage
+htmlcov/
+*.xml
+
+# ── Type Checkers & Linters ─────────────────────────────────────────
+.mypy_cache/
+.ruff_cache/
+
+# ── Jupyter Notebooks ───────────────────────────────────────────────
+.ipynb_checkpoints/
+*.ipynb
+
+# ── Docker ──────────────────────────────────────────────────────────
+# Local override file — not for production
+docker-compose.override.yml
+
+# ── IDEs & Editors ──────────────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# ── OS Files ────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ── Logs ────────────────────────────────────────────────────────────
+*.log
+logs/
+
+# ── Streamlit ───────────────────────────────────────────────────────
+.streamlit/secrets.toml
